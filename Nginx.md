@@ -28,8 +28,7 @@ server {
 }
 
 ```
-Didn't find file in `/etc/nginx/sites-enabled/`
-Symlink with:
+Enable server block with:
 ```
 sudo ln -s /etc/nginx/sites-available/tagcloud.online /etc/nginx/sites-enabled/
 ```

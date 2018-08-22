@@ -1,5 +1,11 @@
+## installation
+[Here is a guide](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-16-04)
 ## setup
-`/etc/nginx/sites-available/tagcloud.online`
+Add the file
+```
+/etc/nginx/sites-available/tagcloud.online
+```
+with content:
 ```text
 
 upstream tagcloud-server {
